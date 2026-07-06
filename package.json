@@ -1,5 +1,5 @@
 {
-  "name": "ccm",
+  "name": "ccm-tool",
   "version": "0.1.0",
   "description": "Claude Code Capability Manager — install, scaffold, and manage skills, agents, hooks, commands, and plugins for Claude Code.",
   "type": "module",
@@ -16,11 +16,18 @@
   "bin": {
     "ccm": "bin/ccm.mjs"
   },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "dev": "tsx bin/ccm.ts",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test"
   },
   "dependencies": {
     "chalk": "^5.3.0",
