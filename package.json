@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "author": "yk <yk201910250@outlook.com>",
-  "homepage": "https://github.com/yk/ccm",
+  "homepage": "https://github.com/ykwolf1/ccm",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yk/ccm.git"
+    "url": "git+https://github.com/ykwolf1/ccm.git"
   },
   "bugs": {
-    "url": "https://github.com/yk/ccm/issues"
+    "url": "https://github.com/ykwolf1/ccm/issues"
   },
   "bin": {
     "ccm": "bin/ccm.mjs"

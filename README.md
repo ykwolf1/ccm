@@ -36,7 +36,7 @@ ccm install ./local-skill                # 从本地路径 / from a local path
 ## 安装 / Install
 
 ```bash
-git clone https://github.com/yk/ccm.git
+git clone https://github.com/ykwolf1/ccm.git
 cd ccm
 npm install
 npm link        # 让 `ccm` 全局可用 / makes `ccm` available globally
@@ -170,7 +170,7 @@ CCM 的范围有意收窄 / CCM is intentionally narrow:
 *PRs welcome. The codebase is ~2.5k lines of fully-typed TypeScript, with vitest covering every command and the trickier lib paths (settings merge, manifest, hook install/uninstall).*
 
 ```bash
-git clone https://github.com/yk/ccm.git
+git clone https://github.com/ykwolf1/ccm.git
 cd ccm
 npm install
 npm test             # 跑测试套件 / run the suite
